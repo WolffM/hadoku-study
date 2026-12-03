@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@wolffm/prefs-client':
-        specifier: ^1.2.3
-        version: 1.2.3(react@19.2.8)(zod@4.4.3)
+        specifier: ^1.2.4
+        version: 1.2.4(react@19.2.8)(zod@4.4.3)
       zod:
         specifier: ^4.1.12
         version: 4.4.3
@@ -37,8 +37,8 @@ importers:
         specifier: ^1.0.18
         version: 1.0.18
       '@wolffm/logger':
-        specifier: 1.4.5
-        version: 1.4.5
+        specifier: 1.4.6
+        version: 1.4.6
       '@wolffm/task-ui-components':
         specifier: 4.23.51
         version: 4.23.51(@wolffm/themes@5.14.21(react@19.2.8))(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -903,12 +903,12 @@ packages:
     resolution: {integrity: sha512-ZnW1nQ9AkF7SiFWXM0Up+BnR7IuYnMZiTvJmiw8eZZ67h3UcUx2Ks4Zf8QxRpiAp6IMP85wTTLLK0HnGK0cMwQ==, tarball: https://npm.pkg.github.com/download/@wolffm/catalogue/1.0.18/a5d75f88b8a3a2e01c2be28c4788fe17d738113d}
     engines: {node: '>=18'}
 
-  '@wolffm/logger@1.4.5':
-    resolution: {integrity: sha512-0st7Zo7DN4g21Fu4+DA0CXZx27HXxejJKnv5bsxMLxtEbzuLUm/Xx/n4TNPn9wTX6uTfhaWQwTWBJ5sx79sIJg==, tarball: https://npm.pkg.github.com/download/@wolffm/logger/1.4.5/5f99e62a77aed1649599a5b144e0338864a348c8}
+  '@wolffm/logger@1.4.6':
+    resolution: {integrity: sha512-eS8dFtssYBhgzHq+20vlng6+8i8G2NnyM1ov/ZBV3mrZLwYZAW2lfm7gdRLu8tXxjCknVE6nNRuhji3BXhwVng==, tarball: https://npm.pkg.github.com/download/@wolffm/logger/1.4.6/f9daf9a820ac0d3d27387de530e854b971f82cd9}
     engines: {node: '>=18'}
 
-  '@wolffm/prefs-client@1.2.3':
-    resolution: {integrity: sha512-h7DGXrnPPn/Z7nA05tPdryM0RBhkqgKmphC3pm3+aXteh1jX4dq1xnbU0FlJmNr8ZDV+i+AQjLP/sSU5poQnZQ==, tarball: https://npm.pkg.github.com/download/@wolffm/prefs-client/1.2.3/7a635d188d5901fba17c76bd6e5a0e9e6190313a}
+  '@wolffm/prefs-client@1.2.4':
+    resolution: {integrity: sha512-w8HFfOTrQJC1py1rtFCid2hnoZvKSad3hBKifbkK5t8HbaQQY1jOevYDTc6gg4SogalORSaiWx8YA7WALU6Ykg==, tarball: https://npm.pkg.github.com/download/@wolffm/prefs-client/1.2.4/84c4cc8cd59dc343d7379f479749086b2aea644f}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
@@ -3226,9 +3226,9 @@ snapshots:
 
   '@wolffm/catalogue@1.0.18': {}
 
-  '@wolffm/logger@1.4.5': {}
+  '@wolffm/logger@1.4.6': {}
 
-  '@wolffm/prefs-client@1.2.3(react@19.2.8)(zod@4.4.3)':
+  '@wolffm/prefs-client@1.2.4(react@19.2.8)(zod@4.4.3)':
     dependencies:
       react: 19.2.8
       zod: 4.4.3
@@ -3241,14 +3241,14 @@ snapshots:
 
   '@wolffm/themes@5.14.21(react@19.2.8)':
     dependencies:
-      '@wolffm/prefs-client': 1.2.3(react@19.2.8)(zod@4.4.3)
+      '@wolffm/prefs-client': 1.2.4(react@19.2.8)(zod@4.4.3)
       react: 19.2.8
       zod: 4.4.3
 
   '@wolffm/worker-utils@2.0.3(hono@4.13.2)(zod@4.6.7)':
     dependencies:
       '@hono/zod-openapi': 1.6.0(hono@4.13.2)(zod@4.6.7)
-      '@wolffm/logger': 1.4.5
+      '@wolffm/logger': 1.4.6
       hono: 4.13.2
     transitivePeerDependencies:
       - zod
