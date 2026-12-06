@@ -17,4 +17,4 @@ export const GAMES: GameDefinition[] = [drillGame, boardGame]
 export const findGame = (id: string | null): GameDefinition | null =>
   GAMES.find(game => game.id === id) ?? null
 
-export type { GameAvailability, GameDefinition, GameProps } from './types'
+export type { GameDefinition, GameProps } from './types'

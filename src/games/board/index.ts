@@ -32,15 +32,4 @@ export const boardGame: GameDefinition = {
   Component: Board
 }
 
-export {
-  bySeedTier,
-  buildBoard,
-  candidateCategories,
-  chooseCategories,
-  labelFor,
-  missingForBoard,
-  pointsFor,
-  DEFAULT_COLUMNS,
-  DEFAULT_ROWS,
-  TIERS
-} from './model'
+export { pointsFor, TIERS } from './model'

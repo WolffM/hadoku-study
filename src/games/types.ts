@@ -27,7 +27,7 @@ export interface GameProps {
   onExit: () => void
 }
 
-export interface GameAvailability {
+interface GameAvailability {
   playable: boolean
   /**
    * Why it cannot be played, when that is worth telling the author.
