@@ -129,16 +129,3 @@ export function logUnhandled(method: string, path: string, error: unknown): void
 		...formatError(error instanceof Error ? error : String(error)),
 	});
 }
-
-/** A D1 write that failed, named by the operation that issued it. */
-export function logDbFailure(
-	operation: string,
-	error: unknown,
-	context: Record<string, unknown> = {}
-): void {
-	log.error(`d1 ${operation} failed`, {
-		operation,
-		...context,
-		...formatError(error instanceof Error ? error : String(error)),
-	});
-}
