@@ -54,7 +54,7 @@ export function similarity(a: Record<string, string>, b: Record<string, string>)
  *  fact, so a majority of values has to match, not a couple. */
 export const ORPHAN_THRESHOLD = 0.6
 
-export type FactChange =
+type FactChange =
   | { kind: 'unchanged'; id: string; after: FactInput }
   | { kind: 'changed'; id: string; before: StudyFact; after: FactInput; notes: string[] }
   | {
@@ -96,7 +96,7 @@ function describe(before: StudyFact, after: FactInput): string[] {
   return notes
 }
 
-export interface FieldChange<T> {
+interface FieldChange<T> {
   before: T
   after: T
 }

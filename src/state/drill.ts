@@ -69,7 +69,7 @@ export function startDrill(setId: string, cards: PlayCard[], shuffle: boolean): 
   }
 }
 
-export function currentCardId(state: DrillState): string | null {
+function currentCardId(state: DrillState): string | null {
   return state.queue[0] ?? null
 }
 

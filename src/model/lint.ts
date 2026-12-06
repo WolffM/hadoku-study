@@ -17,7 +17,7 @@
 import type { Archetype, FactInput, QuestionInput } from '../api/types'
 import { KNOWN_SLOTS } from './slots'
 
-export type Severity = 'error' | 'warning'
+type Severity = 'error' | 'warning'
 
 export interface Finding {
   severity: Severity

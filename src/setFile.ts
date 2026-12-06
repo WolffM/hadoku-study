@@ -41,7 +41,7 @@ export function setFileName(title: string): string {
 }
 
 /** A two-slot fact — the shape a flashcard has always had, named properly. */
-export function flashcard(front: string, back: string): FactInput {
+function flashcard(front: string, back: string): FactInput {
   return { slots: { [LEGACY_PROMPT_SLOT]: front, [LEGACY_ANSWER_SLOT]: back } }
 }
 
