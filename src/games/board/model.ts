@@ -161,4 +161,4 @@ export function missingForBoard(cards: PlayCard[], archetypes?: Archetype[] | nu
 
 export type { Category }
 export { candidateCategories, chooseCategories, labelFor } from './categories'
-export { DEFAULT_COLUMNS, DEFAULT_ROWS } from './generate'
+export { DEFAULT_COLUMNS } from './generate'
