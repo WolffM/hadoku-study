@@ -234,7 +234,7 @@ async function existingFactIds(db: D1Database, setId: string): Promise<Set<strin
  * must not take a read down. An unreadable value reads as "declares none",
  * which degrades a set to a one-column board rather than a 500.
  */
-export function parseArchetypes(raw: string | null): Archetype[] | null {
+function parseArchetypes(raw: string | null): Archetype[] | null {
 	if (!raw) return null;
 	try {
 		const parsed: unknown = JSON.parse(raw);

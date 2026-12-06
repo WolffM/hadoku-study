@@ -78,7 +78,7 @@ interface KnownSlot {
  * than a guess. Unknown slot names are fully supported and always have been —
  * they just need a written `prompt`, since nothing here can invent one.
  */
-export const KNOWN_SLOTS: Record<string, KnownSlot> = {
+const KNOWN_SLOTS: Record<string, KnownSlot> = {
 	who: { question: 'Who?', open: false },
 	what: { question: 'What happened?', open: false },
 	where: { question: 'Where?', open: false },
@@ -118,10 +118,7 @@ export function variantKey(ask: string, given: string[]): string {
  * of them are ambiguous. Harder questions come from declaring fewer givens,
  * which is an authoring decision and not something to guess at.
  */
-export function defaultQuestions(
-	slots: Slots,
-	askable: ReadonlySet<string> | null
-): QuestionDecl[] {
+function defaultQuestions(slots: Slots, askable: ReadonlySet<string> | null): QuestionDecl[] {
 	return Object.keys(slots)
 		.filter((ask) => askable === null || askable.has(ask))
 		.map((ask) => ({ ask }));

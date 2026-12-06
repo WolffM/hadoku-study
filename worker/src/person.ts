@@ -99,7 +99,7 @@ export const keys = {
 	attempt: (setId: string, attemptId: string) => `set:${setId}:attempt:${b64url(attemptId)}`,
 };
 
-export class PrefsUnavailable extends Error {
+class PrefsUnavailable extends Error {
 	constructor(
 		readonly status: number,
 		what: string
@@ -131,11 +131,7 @@ export async function getItem<T>(
 	return await res.json<Item<T>>();
 }
 
-export async function listItems<T>(
-	env: AppEnv,
-	person: Person,
-	prefix: string
-): Promise<Item<T>[]> {
+async function listItems<T>(env: AppEnv, person: Person, prefix: string): Promise<Item<T>[]> {
 	const out: Item<T>[] = [];
 	let after: string | null = null;
 	do {
