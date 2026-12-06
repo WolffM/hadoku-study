@@ -2,8 +2,8 @@ import { defineConfig } from 'vitest/config';
 
 /**
  * Separate from `vite.config.ts` on purpose: that config exists to emit the
- * published bundle and loads `vite-plugin-dts`, which has no business running
- * for a test pass.
+ * published bundle (library mode, peers externalized), which has no business
+ * shaping a test pass.
  */
 export default defineConfig({
 	test: {
