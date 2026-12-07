@@ -45,7 +45,7 @@
     "react-dom": "^19.0.0"
   },
   "dependencies": {
-    "@wolffm/prefs-client": "^1.2.4",
+    "@wolffm/prefs-client": "^1.2.5",
     "zod": "^4.6.6"
   },
   "devDependencies": {
@@ -56,7 +56,7 @@
     "@typescript-eslint/parser": "^8.46.4",
     "@vitejs/plugin-react": "^5.1.0",
     "@wolffm/catalogue": "^1.0.18",
-    "@wolffm/logger": "1.4.7",
+    "@wolffm/logger": "1.4.8",
     "@wolffm/task-ui-components": "4.23.53",
     "@wolffm/themes": "5.14.23",
     "eslint": "^9.39.1",
