@@ -13,6 +13,10 @@ export default defineConfig({
     __HADOKU_APP_NAME__: JSON.stringify(APP_NAME)
   },
   test: {
+    // The fleet's CI budget (hadoku_site#774): a claw stalled under load runs a
+    // 150 ms test past 5 s, so CI waits 30 s; locally the defaults still catch a hang.
+    testTimeout: process.env.CI ? 30_000 : 5_000,
+    hookTimeout: process.env.CI ? 30_000 : 10_000,
     include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
     environment: 'node',
     // The JSON report is what CI's report-tests step reads: every test's
