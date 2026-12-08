@@ -11,12 +11,9 @@ on:
 # PACKAGE_NAME:        npm package published by this repo (always set)
 # WORKER_PACKAGE_NAME: worker package name, if this repo also publishes a worker
 #                      (leave empty if no worker)
-# PM2_SERVICE_NAME:    PM2 service to redeploy on hadoku-server
-#                      (leave empty if no tunnel service)
 env:
   PACKAGE_NAME: "@wolffm/study"
   WORKER_PACKAGE_NAME: "@wolffm/study-worker"
-  PM2_SERVICE_NAME: ""
 
 permissions:
   contents: read
@@ -38,6 +35,10 @@ jobs:
     # Self-hosted by default; `vars.CI_RUNNER` is the on-demand escape hatch
     # and mgmt-api flips it to hosted automatically if every claw is offline.
     runs-on: ${{ fromJSON(vars.CI_RUNNER) }}
+    # A hung run would hold its runner for six hours.
+    # 15 minutes is over twice its p95 in the 14 days to 2026-12-08
+    # (129s, slowest 164s, n=33), loaded claws included.
+    timeout-minutes: 15
     steps:
       - name: Mark the start, so the reported duration is real
         run: echo "JOB_STARTED_AT=$(date -u +%s)" >> "$GITHUB_ENV"
@@ -320,14 +321,6 @@ jobs:
           body: '{"event_type":"packages_updated","client_payload":{"packages":${{ steps.published.outputs.packages }},"sha":"${{ github.sha }}"}}'
           service-key: ${{ secrets.KEY_SERVICE_STUDY }}
 
-      - name: Ask hadoku_site to redeploy the PM2 service
-        if: steps.published.outputs.packages != '' && env.PM2_SERVICE_NAME != ''
-        uses: WolffM/hadoku-actions/repo-action@v1
-        with:
-          verb: notify
-          body: '{"event_type":"redeploy_service","client_payload":{"service":"${{ env.PM2_SERVICE_NAME }}","sha":"${{ github.sha }}"}}'
-          service-key: ${{ secrets.KEY_SERVICE_STUDY }}
-
       # A red run is seen by nobody unless it says so itself: nothing polls
       # these repos. `always()` so RECOVERIES report too -- without the success
       # side the alert state stays broken and the next real failure arrives as a
@@ -339,3 +332,4 @@ jobs:
           job-name: study:publish
           service-key: ${{ secrets.KEY_SERVICE_STUDY }}
           started-at: ${{ env.JOB_STARTED_AT }}
+          timeout-minutes: 15
