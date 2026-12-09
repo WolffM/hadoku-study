@@ -2,7 +2,7 @@
 
 ## CI/CD Deployment Flow
 
-Push to `main` → `publish.yml` builds, sets the version (registry newest + 1 patch, never committed back), publishes `@wolffm/<app-id>` to GitHub Packages, then dispatches `packages_updated` to hadoku_site. There, `update-packages.yml` bumps the lockfile, rebuilds the MF bundle under `public/mf/<app-id>/`, regenerates `registry.json`, and commits. If any CF worker depends on the package, `deploy-workers.yml` runs `pnpm update "@wolffm/*" --latest` and redeploys. GitHub Pages serves the new bundle.
+Push to `main` → CI passes → `publish.yml` builds, sets the version (registry newest + 1 patch, never committed back), publishes `@wolffm/<app-id>` to GitHub Packages, then dispatches `packages_updated` to hadoku_site. There, `update-packages.yml` bumps the lockfile, rebuilds the MF bundle under `public/mf/<app-id>/`, regenerates `registry.json`, and commits. If any CF worker depends on the package, `deploy-workers.yml` runs `pnpm update "@wolffm/*" --latest` and redeploys. GitHub Pages serves the new bundle.
 
 Operational facts:
 

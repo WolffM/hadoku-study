@@ -75,7 +75,7 @@ three of the original hand-written ones were wrong.
 
 ## How it deploys
 
-Push to `main`. CI publishes whichever of this repo's packages actually
+Push to `main`. Once CI passes, `publish.yml` publishes whichever of this repo's packages actually
 changed and notifies the parent platform site, which rebuilds the UI
 bundle and redeploys; D1 migrations apply automatically, before the
 worker's own deploy. The UI and the worker deploy in parallel from one
