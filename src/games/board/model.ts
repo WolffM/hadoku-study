@@ -20,7 +20,7 @@
 
 import type { Archetype } from '../../api/types'
 import type { PlayCard } from '../../model/playCards'
-import { candidateCategories, chooseCategories, type Category } from './categories'
+import { candidateCategories, chooseCategories } from './categories'
 import { DEFAULT_COLUMNS, DEFAULT_ROWS, dealCells } from './generate'
 
 /** Board rows, at a full deal. */
@@ -57,7 +57,7 @@ export interface BoardClue {
   tier: number
 }
 
-export interface BoardColumn {
+interface BoardColumn {
   slot: string
   label: string
   /** row -> clue. A column with fewer questions than rows fills from the top
@@ -159,6 +159,5 @@ export function missingForBoard(cards: PlayCard[], archetypes?: Archetype[] | nu
   return null
 }
 
-export type { Category }
 export { candidateCategories, chooseCategories, labelFor } from './categories'
 export { DEFAULT_COLUMNS } from './generate'
