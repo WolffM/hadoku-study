@@ -100,8 +100,8 @@ importers:
         specifier: ^8.46.4
         version: 8.74.0(eslint@9.39.5)(typescript@5.9.3)
       '@wolffm/worker-utils':
-        specifier: 2.0.5
-        version: 2.0.5(hono@4.13.23)(zod@4.6.7)
+        specifier: 2.0.6
+        version: 2.0.6(hono@4.13.23)(zod@4.6.7)
       eslint:
         specifier: ^9.39.1
         version: 9.39.5
@@ -845,8 +845,8 @@ packages:
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  '@wolffm/worker-utils@2.0.5':
-    resolution: {integrity: sha512-bK5PptMrp44ty8eyIwADGvxKEvU0isI0Iw8/eqF2wdTgQ3miZ/pJ8zfTnoz/JH0KAG0WLe5s+0U2KlkyMmmivA==, tarball: https://npm.pkg.github.com/download/@wolffm/worker-utils/2.0.5/bd411e31ae0cba18bd0c44173fc60280e535615e}
+  '@wolffm/worker-utils@2.0.6':
+    resolution: {integrity: sha512-L/FThxH8+YAu/2gR3VscB1WGvNMg3w0cmzTfd8QzA6efwfQdGeq4D/aCElTd9I0W9nNMg5dLyv6RPBm5sCZH3Q==, tarball: https://npm.pkg.github.com/download/@wolffm/worker-utils/2.0.6/05930784f1aea990947ef0f0f721893120c2926e}
     peerDependencies:
       hono: ^4.13.16
 
@@ -2432,7 +2432,7 @@ snapshots:
       react: 19.3.1
       zod: 4.6.7
 
-  '@wolffm/worker-utils@2.0.5(hono@4.13.23)(zod@4.6.7)':
+  '@wolffm/worker-utils@2.0.6(hono@4.13.23)(zod@4.6.7)':
     dependencies:
       '@hono/zod-openapi': 1.6.3(hono@4.13.23)(zod@4.6.7)
       '@wolffm/logger': 1.4.8
