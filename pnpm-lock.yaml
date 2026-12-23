@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@wolffm/prefs-client':
         specifier: ^1.2.6
-        version: 1.2.7(react@19.3.1)(zod@4.6.7)
+        version: 1.2.8(react@19.3.1)(zod@4.6.7)
       zod:
         specifier: ^4.6.6
         version: 4.6.7
@@ -34,11 +34,11 @@ importers:
         specifier: ^5.1.0
         version: 5.2.0(vite@7.3.8(yaml@2.9.1))
       '@wolffm/catalogue':
-        specifier: ^1.0.18
-        version: 1.0.18
+        specifier: ^1.0.19
+        version: 1.0.19
       '@wolffm/logger':
-        specifier: 1.4.8
-        version: 1.4.8
+        specifier: 1.4.9
+        version: 1.4.9
       '@wolffm/task-ui-components':
         specifier: 4.23.59
         version: 4.23.59(@wolffm/themes@5.14.28(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -100,8 +100,8 @@ importers:
         specifier: ^8.46.4
         version: 8.74.0(eslint@9.39.5)(typescript@5.9.3)
       '@wolffm/worker-utils':
-        specifier: 2.0.6
-        version: 2.0.6(hono@4.13.23)(zod@4.6.7)
+        specifier: 2.0.7
+        version: 2.0.7(hono@4.13.23)(zod@4.6.7)
       eslint:
         specifier: ^9.39.1
         version: 9.39.5
@@ -817,16 +817,16 @@ packages:
   '@vitest/utils@4.1.12':
     resolution: {integrity: sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA==}
 
-  '@wolffm/catalogue@1.0.18':
-    resolution: {integrity: sha512-ZnW1nQ9AkF7SiFWXM0Up+BnR7IuYnMZiTvJmiw8eZZ67h3UcUx2Ks4Zf8QxRpiAp6IMP85wTTLLK0HnGK0cMwQ==, tarball: https://npm.pkg.github.com/download/@wolffm/catalogue/1.0.18/a5d75f88b8a3a2e01c2be28c4788fe17d738113d}
+  '@wolffm/catalogue@1.0.19':
+    resolution: {integrity: sha512-2WfCPP8qW3q1I8GDPA2pkfGQZb0z5DncckvxmgyaTBzzBDbzB/pIeoceiJNe7LYu6F7e4z7FpyIiUtWzAiXgLA==, tarball: https://npm.pkg.github.com/download/@wolffm/catalogue/1.0.19/d749131be3d1341b99ac49bfb462b70f42f15790}
     engines: {node: '>=18'}
 
-  '@wolffm/logger@1.4.8':
-    resolution: {integrity: sha512-szs2TYvTmlNv+MZdrTy4pBrlEeeWcxNawPbVrsI67iceeUI3biRqotXQ4dES5TcKaNAjlzIKoxpO7joUem/JlQ==, tarball: https://npm.pkg.github.com/download/@wolffm/logger/1.4.8/b151437faa0c59430f91e0e106120253af14eac9}
+  '@wolffm/logger@1.4.9':
+    resolution: {integrity: sha512-Ng7ifzZ0oprZ+QrM/VRw2VOzaIRwK/4H8/+hDrz2qgc6U2DBQXjauOvOhUrxrk9Jxf9mbQr78+hs3WST4V8MCw==, tarball: https://npm.pkg.github.com/download/@wolffm/logger/1.4.9/fa83c477fb1838bb074aa59f6161f1a40a2b33ff}
     engines: {node: '>=18'}
 
-  '@wolffm/prefs-client@1.2.7':
-    resolution: {integrity: sha512-/02LVFeeHAi1icj8ebE7K0m40fABersZTGi2WX9jaitFrHJBvCffbBM11jgeSohxMCDPhYQa1h0BDAb5S56fyw==, tarball: https://npm.pkg.github.com/download/@wolffm/prefs-client/1.2.7/0ea8904ad8d54fc97b1ba42457b7d889cd78a82f}
+  '@wolffm/prefs-client@1.2.8':
+    resolution: {integrity: sha512-Hd9MGBs5loL6fe/RzQFkfVAYa5qzSfdNvVlo0jOfpwiPmGSuReX0kvMaMACCCmfAyUXfBsD18gob945gZZp/JQ==, tarball: https://npm.pkg.github.com/download/@wolffm/prefs-client/1.2.8/d299db6e7d159ba2bae6a2f5370927b7780430c8}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
@@ -845,8 +845,8 @@ packages:
     peerDependencies:
       react: ^18.0.0 || ^19.0.0
 
-  '@wolffm/worker-utils@2.0.6':
-    resolution: {integrity: sha512-L/FThxH8+YAu/2gR3VscB1WGvNMg3w0cmzTfd8QzA6efwfQdGeq4D/aCElTd9I0W9nNMg5dLyv6RPBm5sCZH3Q==, tarball: https://npm.pkg.github.com/download/@wolffm/worker-utils/2.0.6/05930784f1aea990947ef0f0f721893120c2926e}
+  '@wolffm/worker-utils@2.0.7':
+    resolution: {integrity: sha512-IdUZJ4guMaoJ7RoaUHkcjTBAadg0r8dYSO1222H9w2XHLC/ag6WAywbO0nHcb1lF07vFsKZ47z2O6JgMuWjWjw==, tarball: https://npm.pkg.github.com/download/@wolffm/worker-utils/2.0.7/dddf7869d208731346f869a9b6c58b685f519a54}
     peerDependencies:
       hono: ^4.13.16
 
@@ -2411,11 +2411,11 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@wolffm/catalogue@1.0.18': {}
+  '@wolffm/catalogue@1.0.19': {}
 
-  '@wolffm/logger@1.4.8': {}
+  '@wolffm/logger@1.4.9': {}
 
-  '@wolffm/prefs-client@1.2.7(react@19.3.1)(zod@4.6.7)':
+  '@wolffm/prefs-client@1.2.8(react@19.3.1)(zod@4.6.7)':
     dependencies:
       react: 19.3.1
       zod: 4.6.7
@@ -2428,14 +2428,14 @@ snapshots:
 
   '@wolffm/themes@5.14.28(react@19.3.1)':
     dependencies:
-      '@wolffm/prefs-client': 1.2.7(react@19.3.1)(zod@4.6.7)
+      '@wolffm/prefs-client': 1.2.8(react@19.3.1)(zod@4.6.7)
       react: 19.3.1
       zod: 4.6.7
 
-  '@wolffm/worker-utils@2.0.6(hono@4.13.23)(zod@4.6.7)':
+  '@wolffm/worker-utils@2.0.7(hono@4.13.23)(zod@4.6.7)':
     dependencies:
       '@hono/zod-openapi': 1.6.3(hono@4.13.23)(zod@4.6.7)
-      '@wolffm/logger': 1.4.8
+      '@wolffm/logger': 1.4.9
       hono: 4.13.23
     transitivePeerDependencies:
       - zod
